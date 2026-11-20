@@ -2,7 +2,7 @@
 
 This repository contains a static website hosted on GitHub Pages. Keep changes compatible with static hosting and avoid introducing server-side runtime requirements.
 
-Plugin set and remotes: `.cursor/rules/stupid-audio.mdc`. The full family is live on the public catalog. Do not omit a listed plugin.
+Plugin set and remotes: `.cursor/rules/stupid-audio.mdc`. Shipped plugins stay on the public catalog. fD1ST is WIP and stays off `docs/effects.html` until the Meat Bag asks.
 
 # Stupid Audio website
 
@@ -30,4 +30,4 @@ Each plugin section has Website, Manual, Download, and GitHub.
 
 ## Effects (`docs/effects.html`)
 
-Give each plugin—ƒR3Z0 then ƒN0B—a 3-5 sentence blurb from that plugin's checkout or GitHub remote. Same logo, shot, and action rules as Instruments. Meta is VST3 (do not claim standalone unless that plugin ships it).
+Give each plugin—ƒR3Z0 then ƒN0B—a 3-5 sentence blurb from that plugin's checkout or GitHub remote. Same logo, shot, and action rules as Instruments. Meta is VST3 (do not claim standalone unless that plugin ships it). Do not add ƒD1ST to this page until asked.
