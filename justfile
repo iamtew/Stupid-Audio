@@ -49,6 +49,12 @@ wix-copy:
     Copy-Item assets/installer-banner.bmp '{{src}}\V4JB\installer\banner.bmp' -Force
     Copy-Item assets/installer-dialog.bmp '{{src}}\F4RT\installer\dialog.bmp' -Force
     Copy-Item assets/installer-banner.bmp '{{src}}\F4RT\installer\banner.bmp' -Force
+    Copy-Item assets/installer-dialog.bmp '{{src}}\fN0B\installer\dialog.bmp' -Force
+    Copy-Item assets/installer-banner.bmp '{{src}}\fN0B\installer\banner.bmp' -Force
+    Copy-Item assets/installer-dialog.bmp '{{src}}\fR3Z0\installer\dialog.bmp' -Force
+    Copy-Item assets/installer-banner.bmp '{{src}}\fR3Z0\installer\banner.bmp' -Force
+    Copy-Item assets/installer-dialog.bmp '{{src}}\fD1ST\installer\dialog.bmp' -Force
+    Copy-Item assets/installer-banner.bmp '{{src}}\fD1ST\installer\banner.bmp' -Force
 
 # Pull each plugin's main docs shot into docs/img/. Sources live under ~/src.
 screenshots:
